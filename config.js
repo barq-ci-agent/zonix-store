@@ -1,0 +1,1 @@
+window.CONFIG={SINGLE:"zonix",URL:"https://hcxgznflhxjjrasdpkbq.supabase.co",KEY:"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhjeGd6bmZsaHhqanJhc2Rwa2JxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU0MDgzMzMsImV4cCI6MjExMDk4NDMzM30.4VD48Qyc55RVJIbqTTjAfaes0UtWFGVjZx6EhF430wo"};
